@@ -1,0 +1,26 @@
+# Dependencies and build output
+node_modules/
+dist/
+lib/
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+.circle/
+recovery_file*
+
+# Local debug captures
+traces.jsonl
+console.jsonl
+*.log
+
+# Foundry
+contracts/out/
+contracts/cache/
+cache/
+out/
+
+# Deploy tooling
+.vercel/
+.netlify/
